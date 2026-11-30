@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-18T20:38:19+00:00",
+  "generatedAt": "2026-11-30T08:34:43+00:00",
   "source": "https://github.com/openclaw/openclaw",
   "authors": [
     {
@@ -88,16 +88,16 @@
       "identityRole": "Arca agent identity",
       "title": "fix: conversation listing with thousands of Slack conversations blocks the Gateway main thread",
       "url": "https://github.com/openclaw/openclaw/pull/196089",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-09T15:59:19Z",
-      "updatedAt": "2026-11-10T10:03:41Z",
-      "closedAt": null,
-      "mergedAt": null,
-      "headSha": "fc8428edde3a21401eaf84b2dfadfed23bbc009e",
-      "baseSha": "4c08df23e19cae1eefb0f1f6a5c85e4d0b206fef",
-      "headOpenClawVersion": "2026.11.2",
-      "baseOpenClawVersion": "2026.11.2",
+      "updatedAt": "2026-11-30T06:59:00Z",
+      "closedAt": "2026-11-30T06:58:46Z",
+      "mergedAt": "2026-11-30T06:58:46Z",
+      "headSha": "6a28f2030684bb2465c50209b9955ba898476aa1",
+      "baseSha": "23322b598c8ec4d33e577a397b5ac2404d36cba5",
+      "headOpenClawVersion": "2026.11.12",
+      "baseOpenClawVersion": "2026.11.12",
       "labels": [
         "gateway",
         "size: M",
