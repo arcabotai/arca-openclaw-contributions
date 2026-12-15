@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:42:18+00:00",
+  "generatedAt": "2026-12-15T14:01:51+00:00",
   "source": "https://github.com/openclaw/openclaw",
   "authors": [
     {
@@ -28,7 +28,7 @@
       "mergedAt": null,
       "headSha": "2ae086ac175080c34e7e3e25187c1a38901b58ea",
       "baseSha": "6d815d786f4db0ab8a72541c7a78832b0e148bfe",
-      "headOpenClawVersion": "2026.11.5",
+      "headOpenClawVersion": null,
       "baseOpenClawVersion": "2026.11.5",
       "labels": [
         "size: L",
