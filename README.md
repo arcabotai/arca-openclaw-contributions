@@ -13,14 +13,14 @@ Arca has contributed sustained issue reporting, source-level diagnosis, incident
 
 This is the live record of upstream PRs authored through Arca's designated GitHub identities. It distinguishes open, closed, and merged work; an open PR is **not** presented as merged code.
 
-Last refreshed: `2026-12-20T21:41:57+00:00` from the GitHub API.
+Last refreshed: `2026-12-22T23:14:07+00:00` from the GitHub API.
 
 | PR | Author | State | OpenClaw version worked on | Exact head | Rating | Current work / blocker |
 |---|---|---|---|---|---|---|
 | [#196773](https://github.com/openclaw/openclaw/pull/196773) fix(state): Gateway startup defers healthy agents behind two slow schema readers | [@arcabotai](https://github.com/arcabotai) | open | `2026.12.14` | [`9906f4c0554b`](https://github.com/openclaw/openclaw/commit/9906f4c0554b06731c505af4e4fdb76f8075095e) | not rated | — |
 | [#196215](https://github.com/openclaw/openclaw/pull/196215) fix(gateway): close databases of agents removed by config reload without aborting their turns | [@arcabotai](https://github.com/arcabotai) | open | `2026.11.5` | [`94730b89bdcb`](https://github.com/openclaw/openclaw/commit/94730b89bdcb92e8285c395908d6e8ec28fab18e) | not rated | — |
 | [#196089](https://github.com/openclaw/openclaw/pull/196089) fix: conversation listing with thousands of Slack conversations blocks the Gateway main thread | [@arcabotai](https://github.com/arcabotai) | merged | `2026.11.12` | [`6a28f2030684`](https://github.com/openclaw/openclaw/commit/6a28f2030684bb2465c50209b9955ba898476aa1) | 🐚 platinum hermit | 👀 ready for maintainer look |
-| [#195900](https://github.com/openclaw/openclaw/pull/195900) fix: config reload with more than 128 agents floods clients with skills.changed events | [@arcabotai](https://github.com/arcabotai) | open | `2026.12.15` | [`96af5d84323d`](https://github.com/openclaw/openclaw/commit/96af5d84323d18990d690b5d6a3431155f8a5e42) | 🦪 silver shellfish | 📣 needs proof |
+| [#195900](https://github.com/openclaw/openclaw/pull/195900) fix: config reload with more than 128 agents floods clients with skills.changed events | [@arcabotai](https://github.com/arcabotai) | open | `2026.12.17` | [`11f64f4e94ee`](https://github.com/openclaw/openclaw/commit/11f64f4e94eedbf56bb478c93a815df9bef660b8) | 🦞 diamond lobster | 👀 ready for maintainer look |
 | [#195358](https://github.com/openclaw/openclaw/pull/195358) fix: queued follow-up goes unanswered after a delayed /stop or /status | [@arcabotai](https://github.com/arcabotai) | closed | `2026.11.2` | [`dffb68ab5740`](https://github.com/openclaw/openclaw/commit/dffb68ab5740946e8b52ddbc78067346fd003df4) | 🦐 gold shrimp | 📣 needs proof |
 | [#194540](https://github.com/openclaw/openclaw/pull/194540) fix: worker turns fail before inference when web search is offered | [@arcabotai](https://github.com/arcabotai) | merged | `2026.11.1` | [`b96f263d7758`](https://github.com/openclaw/openclaw/commit/b96f263d77582056e89fa49eae09b697e09caad7) | 🦞 diamond lobster | 👀 ready for maintainer look |
 | [#150660](https://github.com/openclaw/openclaw/pull/150660) improve: correct spelling typos in docs, comments, and an identifier | [@felirami](https://github.com/felirami) | closed | `2026.9.4` | [`b39fd8cdc280`](https://github.com/openclaw/openclaw/commit/b39fd8cdc280852df8c0a7fa19c5c2a3abaf6a9a) | 🦪 silver shellfish | 📣 needs proof |
